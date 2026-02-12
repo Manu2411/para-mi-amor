@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ff4e8b, #ff9a9e);
+}
+
+/* Pantalla inicial */
+.container {
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+h1 {
+  font-size: 3em;
+}
+
+p {
+  max-width: 500px;
+  margin: auto;
+  font-size: 1.2em;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  background: white;
+  color: #ff4e8b;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* Pantalla sorpresa */
+.sorpresa {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Corazón grande */
+.heart-big {
+  width: 150px;
+  height: 150px;
+  background: rgb(209, 28, 28);
+  position: relative;
+  transform: rotate(45deg);
+  animation: pulse 1.5s infinite;
+}
+
+.heart-big::before,
+.heart-big::after {
+  content: "";
+  width: 150px;
+  height: 150px;
+  background: rgb(209, 28, 28);
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart-big::before {
+  top: -75px;
+  left: 0;
+}
+
+.heart-big::after {
+  left: -75px;
+  top: 0;
+}
+
+/* Poema */
+.poema {
+  margin-top: 40px;
+  font-size: 1.2em;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+.poema.mostrar {
+  opacity: 1;
+}
+
+/* Contador */
+.contador {
+  margin-top: 40px;
+  font-size: 1.3em;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.contador.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.back-btn {
+  margin-top: 30px;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1) rotate(45deg);
+  }
+  50% {
+    transform: scale(1.2) rotate(45deg);
+  }
+  100% {
+    transform: scale(1) rotate(45deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
