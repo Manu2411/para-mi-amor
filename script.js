@@ -80,7 +80,7 @@ function actualizarContador() {
         <strong>${horas}</strong> horas <br>
         <strong>${minutos}</strong> minutos <br>
         <strong>${segundos}</strong> segundos <br><br>
-        desde que me enamore de ud, de esos hermosos 👀,
+        desde que me enamore de ud, de esos ojos hermosos 👀,
         esa boquita que me vuelve loco 👄
         y que supe que tendriamos una hermosa historia ❤️
         ❤️La Amo mi princesa❤️
